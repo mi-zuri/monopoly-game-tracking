@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+CLAUDE.md
+__pycache__/
+videos/
+*.mp4
